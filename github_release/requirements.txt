@@ -1,0 +1,11 @@
+# Paper run: Python 3.12.10, PyTorch 2.5.1 (CUDA 12.1). The last notebook cell prints the exact
+# versions of the other packages; pin them here after a fresh run.
+numpy
+pandas
+torch==2.5.1
+scikit-learn
+xgboost
+scipy
+matplotlib
+seaborn
+jupyter
